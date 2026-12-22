@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корзина - Народные промыслы</title>
+  <link rel="icon" href="images/sneg.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container header-row">
+      <a href="index.html" class="logo">Народные промыслы<small>изделия студентов колледжа</small></a>
+      <nav class="menu">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О колледже</a>
+        <a href="cart.html" class="active">Корзина <span id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>Корзина</h1>
+
+      <!-- Список товаров в корзине -->
+      <div id="cart-list"></div>
+      <p class="total" id="cart-total"></p>
+
+      <!-- Форма заказа -->
+      <form class="order-form" id="order-form">
+        <h2>Оформление заказа</h2>
+        <label>Ваше имя
+          <input type="text" name="name" required minlength="2">
+        </label>
+        <label>Телефон
+          <input type="tel" name="phone" placeholder="+7 900 000-00-00" required pattern="[0-9+\(\) \-]{10,18}" title="Введите номер телефона, например +7 900 000-00-00">
+        </label>
+        <label>Способ получения
+          <select name="delivery">
+            <option>Самовывоз из колледжа</option>
+            <option>Доставка почтой</option>
+          </select>
+        </label>
+        <label>Комментарий
+          <textarea name="comment" rows="3"></textarea>
+        </label>
+        <button type="submit" class="btn">Оформить заказ</button>
+      </form>
+
+      <!-- Сообщение после заказа -->
+      <div class="message" id="order-message" hidden></div>
+    </section>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="footer">
+    <div class="container">
+      <p>БПОУ ВО «Губернаторский колледж народных промыслов», г. Вологда, ул. Козлёнская, д. 117</p>
+      <p>Учебный проект. Это не официальный сайт колледжа, товары и цены условные.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

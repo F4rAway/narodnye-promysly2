@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Товар - Народные промыслы</title>
+  <link rel="icon" href="images/sneg.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container header-row">
+      <a href="index.html" class="logo">Народные промыслы<small>изделия студентов колледжа</small></a>
+      <nav class="menu">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html" class="active">Каталог</a>
+        <a href="about.html">О колледже</a>
+        <a href="cart.html">Корзина <span id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container section">
+      <p><a href="catalog.html">Вернуться в каталог</a></p>
+      <!-- Сюда script.js выводит выбранный товар -->
+      <div class="product-page" id="product"></div>
+    </div>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="footer">
+    <div class="container">
+      <p>БПОУ ВО «Губернаторский колледж народных промыслов», г. Вологда, ул. Козлёнская, д. 117</p>
+      <p>Учебный проект. Это не официальный сайт колледжа, товары и цены условные.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

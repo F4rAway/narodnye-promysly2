@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Народные промыслы - интернет-магазин изделий колледжа</title>
+  <link rel="icon" href="images/sneg.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container header-row">
+      <a href="index.html" class="logo">Народные промыслы<small>изделия студентов колледжа</small></a>
+      <nav class="menu">
+        <a href="index.html" class="active">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О колледже</a>
+        <a href="cart.html">Корзина <span id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Первый экран -->
+    <section class="banner">
+      <div class="container banner-row">
+        <div>
+          <h1>Изделия ручной работы от студентов колледжа</h1>
+          <p>Вологодское кружево, вышивка, роспись по дереву и по ткани.</p>
+          <a href="catalog.html" class="btn">Перейти в каталог</a>
+        </div>
+        <img src="images/salfetka.svg" alt="Кружевная салфетка">
+      </div>
+    </section>
+
+    <!-- Категории -->
+    <section class="container section">
+      <h2>Категории</h2>
+      <div class="categories">
+        <a href="catalog.html?category=lace"><img src="images/vorotnik.svg" alt="">Кружево</a>
+        <a href="catalog.html?category=embroidery"><img src="images/polotence.svg" alt="">Вышивка</a>
+        <a href="catalog.html?category=wood"><img src="images/doska.svg" alt="">Роспись по дереву</a>
+        <a href="catalog.html?category=fabric"><img src="images/platok.svg" alt="">Роспись по ткани</a>
+      </div>
+    </section>
+
+    <!-- Популярные товары, выводятся из script.js -->
+    <section class="container section">
+      <h2>Популярные изделия</h2>
+      <div class="products" id="popular"></div>
+    </section>
+
+    <!-- Как заказать -->
+    <section class="container section">
+      <h2>Как сделать заказ</h2>
+      <ol class="steps">
+        <li>Выберите изделие в каталоге и добавьте его в корзину.</li>
+        <li>Откройте корзину и проверьте количество.</li>
+        <li>Заполните форму: имя, телефон и способ получения.</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="footer">
+    <div class="container">
+      <p>БПОУ ВО «Губернаторский колледж народных промыслов», г. Вологда, ул. Козлёнская, д. 117</p>
+      <p>Учебный проект. Это не официальный сайт колледжа, товары и цены условные.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

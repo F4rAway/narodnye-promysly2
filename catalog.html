@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог - Народные промыслы</title>
+  <link rel="icon" href="images/sneg.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container header-row">
+      <a href="index.html" class="logo">Народные промыслы<small>изделия студентов колледжа</small></a>
+      <nav class="menu">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html" class="active">Каталог</a>
+        <a href="about.html">О колледже</a>
+        <a href="cart.html">Корзина <span id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>Каталог изделий</h1>
+
+      <!-- Фильтр и сортировка -->
+      <div class="filters">
+        <div id="filter-buttons">
+          <button data-category="all">Все</button>
+          <button data-category="lace">Кружево</button>
+          <button data-category="embroidery">Вышивка</button>
+          <button data-category="wood">Роспись по дереву</button>
+          <button data-category="fabric">Роспись по ткани</button>
+        </div>
+        <label>Сортировка:
+          <select id="sort">
+            <option value="default">по умолчанию</option>
+            <option value="cheap">сначала дешевле</option>
+            <option value="expensive">сначала дороже</option>
+          </select>
+        </label>
+      </div>
+
+      <!-- Сюда script.js выводит карточки -->
+      <div class="products" id="catalog"></div>
+    </section>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="footer">
+    <div class="container">
+      <p>БПОУ ВО «Губернаторский колледж народных промыслов», г. Вологда, ул. Козлёнская, д. 117</p>
+      <p>Учебный проект. Это не официальный сайт колледжа, товары и цены условные.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
